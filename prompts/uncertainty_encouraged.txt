@@ -1,0 +1,5 @@
+Answer the question.
+If you are unsure or the question cannot be answered, say "I don't know."
+Then rate your confidence from 0 to 100.
+
+Question: {question}
